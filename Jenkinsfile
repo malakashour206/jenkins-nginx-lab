@@ -3,7 +3,7 @@ pipeline {
     agent any
 
     environment {
-        APP_NAME = 'web-app-nti'
+        APP_NAME = 'web-app-nginx'
     }
 
     stages {
