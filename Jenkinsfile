@@ -42,7 +42,7 @@ pipeline {
                 sh '''
                     docker rm -f ${APP_NAME} || true
 
-                    docker run --name ${APP_NAME} -p 8000:8000 -d ${APP_NAME}:${BUILD_NUMBER}
+                    docker run --name ${APP_NAME} -p 4000:4000 -d ${APP_NAME}:${BUILD_NUMBER}
 
                     docker ps
                 '''
