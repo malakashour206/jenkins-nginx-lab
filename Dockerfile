@@ -5,7 +5,7 @@ FROM alpine:latest AS builder
 WORKDIR /app
 
 RUN mkdir -p /app/html && \
-    echo '<h1>Hello, World! From NTI AiOps</h1>' > /app/html/index.html
+    echo '<h1>Hello, World! From Nginx AiOps</h1>' > /app/html/index.html
 
 
 # Stage 2: Nginx production server
